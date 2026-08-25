@@ -1,0 +1,16 @@
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\config\CorsConfig.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\config\PasswordConfig.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\controller\AuthController.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\controller\ProductController.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\dto\AuthResponse.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\dto\LoginRequest.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\dto\ProductRequest.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\dto\RegisterRequest.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\entity\Product.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\entity\User.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\exception\ApiExceptionHandler.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\InventoryBackendApplication.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\repository\ProductRepository.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\repository\UserRepository.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\service\AuthService.java
+C:\Users\Kowshika\OneDrive\Desktop\Inventory_Management_Project\backend\src\main\java\com\inventoryflow\service\ProductService.java
